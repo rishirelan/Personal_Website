@@ -851,11 +851,35 @@
             </div>
 
             <button onclick="toggleAccordion('more-recommendations')" aria-expanded="false" aria-controls="more-recommendations" class="text-sm font-bold text-accent hover:underline focus:outline-none clickable flex items-center justify-center gap-1.5 mx-auto mt-8">
-                View 10 more recommendations <i class="fas fa-chevron-down text-xs transition-transform duration-300" id="more-recommendations-icon" aria-hidden="true"></i>
+                View 11 more recommendations <i class="fas fa-chevron-down text-xs transition-transform duration-300" id="more-recommendations-icon" aria-hidden="true"></i>
             </button>
 
             <div id="more-recommendations" class="accordion-content">
                 <div class="columns-1 md:columns-2 lg:columns-3 gap-6 w-full max-w-7xl mx-auto mt-8" data-aos="fade-up">
+
+                    <div class="spotlight-card p-8 rounded-xl flex flex-col group mb-6 break-inside-avoid w-full inline-block" data-tilt data-tilt-max="2" data-tilt-speed="400" onmousemove="handleMouseMove(event)">
+                        <div class="text-accent text-4xl mb-6 transform transition-transform group-hover:translate-z-[20px]"><i class="fas fa-quote-left" aria-hidden="true"></i></div>
+                        <div class="flex-grow mb-6 relative transform transition-transform group-hover:translate-z-[10px]">
+                            <div class="text-sm text-slate-600 dark:text-slate-300 italic leading-relaxed line-clamp-6 transition-all duration-300">
+                                "I worked closely with Rishi for three years at Siemens Energy on Battery Energy Storage Systems (BESS), and I can honestly say he's one of the sharpest and most dependable people I've worked with (if anyone is wondering, I don't report to him anymore).
+                                <br><br>
+                                Rishi is really good at maths. He has a way of breaking a complex problem down to its basics and working through it step by step. Whenever we got stuck on a tough analytical problem, I knew I could go to him.
+                                <br><br>
+                                I personally like his style of straight talk. He tells you exactly what he thinks and explains why. There are no hidden agendas and no beating around the bush. Working with someone like that makes things so much easier, and it's something I've always valued in him.
+                                <br><br>
+                                He's also very curious about new technology and keeps exploring new ideas. What I respect most is that he's always ready to learn from anyone, whatever their age or area of expertise. For him, a good idea is a good idea, no matter who it comes from.
+                                <br><br>
+                                Most importantly, Rishi is someone you can trust. When he gives his word, he keeps it.
+                                <br><br>
+                                I'd recommend Rishi to any team without a second thought. Whoever gets to work with him next is lucky."
+                            </div>
+                            <button class="read-more-btn text-xs font-bold text-accent mt-3 hover:underline focus:outline-none clickable">Read More <i class="fas fa-chevron-down ml-1" aria-hidden="true"></i></button>
+                        </div>
+                        <div class="border-t border-slate-200 dark:border-white/10 pt-4 mt-auto transform transition-transform group-hover:translate-z-[15px]">
+                            <p class="text-slate-900 dark:text-white font-bold text-sm">Lalit Kumar, PhD</p>
+                            <p class="text-xs text-slate-500">Technical Lead at <a href="https://www.siemens-energy.com/" target="_blank" rel="noopener noreferrer" class="hover:text-accent hover:underline transition-colors clickable">Siemens Energy</a></p>
+                        </div>
+                    </div>
 
                     <div class="spotlight-card p-8 rounded-xl flex flex-col group mb-6 break-inside-avoid w-full inline-block" data-tilt data-tilt-max="2" data-tilt-speed="400" onmousemove="handleMouseMove(event)">
                         <div class="text-accent text-4xl mb-6 transform transition-transform group-hover:translate-z-[20px]"><i class="fas fa-quote-left" aria-hidden="true"></i></div>
